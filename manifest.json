@@ -1,0 +1,16 @@
+{
+  "manifest_version": 3,
+  "name": "Bookmark Lens",
+  "version": "0.1.0",
+  "description": "View Chrome bookmarks grouped by date and domain without modifying them.",
+  "permissions": ["bookmarks", "sidePanel", "tabs"],
+  "action": {
+    "default_title": "Bookmark Lens"
+  },
+  "background": {
+    "service_worker": "background.js"
+  },
+  "side_panel": {
+    "default_path": "sidepanel.html"
+  }
+}

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bookmark Lens</title>
+    <link rel="stylesheet" href="sidepanel.css" />
+  </head>
+  <body>
+    <header>
+      <div class="title-row">
+        <h1>Bookmark Lens</h1>
+        <button id="reloadBtn" title="再読み込み">↻</button>
+      </div>
+
+      <div class="controls" role="group" aria-label="表示モード">
+        <button id="dateDomainBtn" class="active">日付 → ドメイン</button>
+        <button id="domainDateBtn">ドメイン → 日付</button>
+      </div>
+
+      <div class="filters">
+        <input id="searchInput" type="search" placeholder="タイトル / URL / ドメイン / 元フォルダで検索" />
+        <select id="rangeSelect" title="期間">
+          <option value="all">全期間</option>
+          <option value="today">今日</option>
+          <option value="7">7日</option>
+          <option value="30">30日</option>
+          <option value="90">90日</option>
+        </select>
+      </div>
+
+      <div id="summary" class="summary"></div>
+    </header>
+
+    <main id="app"></main>
+
+    <template id="emptyTemplate">
+      <div class="empty">
+        <div class="empty-title">該当するブックマークがありません</div>
+        <div class="empty-subtitle">検索条件や期間を変えてみてください。</div>
+      </div>
+    </template>
+
+    <script src="sidepanel.js"></script>
+  </body>
+</html>
